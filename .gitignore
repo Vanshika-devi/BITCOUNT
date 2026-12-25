@@ -1,0 +1,61 @@
+# --- Python & Virtual Environments ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# --- Jupyter Notebooks ---
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# --- Datasets (Never commit raw Petri dish images) ---
+dataset/raw
+data/processed/
+data/interim/
+datasets/
+*.zip
+*.tar.gz
+*.rar
+
+# --- ML Models, Weights & Training Runs ---
+*.pt
+*.pth
+*.onnx
+*.engine
+*.safetensors
+runs/
+weights/
+checkpoints/
+wandb/
+mlruns/
+
+# --- Environment Variables & Secrets ---
+.env
+.env.*
+!.env.example
+
+# --- Local Databases & Logs ---
+*.db
+*.sqlite
+*.sqlite3
+*.log
+logs/
+
+# --- Frontend (if using React/Vite/Node) ---
+node_modules/
+dist/
+build/
+.next/
+
+# --- OS & Editor Files ---
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
