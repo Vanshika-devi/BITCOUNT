@@ -1,61 +1,74 @@
-# --- Python & Virtual Environments ---
-__pycache__/
-*.py[cod]
-*$py.class
-*.so
+
+# ==============================
+# BIOCOUNT - Git Ignore
+# ==============================
+
+# Python virtual environments
 .venv/
 venv/
 env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
 .pytest_cache/
 .mypy_cache/
 .ruff_cache/
 
-# --- Jupyter Notebooks ---
+# Jupyter checkpoints
 .ipynb_checkpoints/
-*/.ipynb_checkpoints/
 
-# --- Datasets (Never commit raw Petri dish images) ---
-dataset/raw
-data/processed/
-data/interim/
-datasets/
-*.zip
-*.tar.gz
-*.rar
-
-# --- ML Models, Weights & Training Runs ---
-*.pt
-*.pth
-*.onnx
-*.engine
-*.safetensors
-runs/
-weights/
-checkpoints/
-wandb/
-mlruns/
-
-# --- Environment Variables & Secrets ---
+# Environment variables and secrets
 .env
 .env.*
 !.env.example
 
-# --- Local Databases & Logs ---
-*.db
-*.sqlite
-*.sqlite3
+# Dataset: original images
+dataset/raw/
+
+# Cleaned annotation exports
+dataset/cleaned/*.json
+
+# Generated normalized images
+dataset/processed/normalized_images/
+
+# Generated YOLO datasets
+dataset/processed/yolo_dataset/
+dataset/processed/yolo_tiled_768/
+
+# Dataset archives
+exports/
+*.zip
+
+# Model weights and checkpoints
+*.pt
+*.pth
+*.onnx
+*.safetensors
+*.ckpt
+
+# Training outputs
+runs/
+wandb/
+mlruns/
+
+# Logs
 *.log
-logs/
 
-# --- Frontend (if using React/Vite/Node) ---
-node_modules/
-dist/
-build/
-.next/
-
-# --- OS & Editor Files ---
-.vscode/
-.idea/
+# Temporary files
+*.tmp
+*.bak
+*.swp
 .DS_Store
 Thumbs.db
-desktop.ini
+
+# IDE settings
+.idea/
+.vscode/
+
+# Build outputs
+dist/
+build/
+node_modules/
+coverage/
