@@ -1,0 +1,4 @@
+density,images,actual_total,predicted_total,MAE,RMSE,signed_error,under_counted,over_counted,exact
+Low,19,435,402,2.263,3.487,-1.737,11,4,4
+Medium,21,2277,2241,3.333,4.84,-1.714,10,9,2
+High,15,5539,5545,10.4,12.997,0.4,6,8,1

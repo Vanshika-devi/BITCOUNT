@@ -1,0 +1,2 @@
+model,model_architecture,evaluation_split,number_of_images,actual_colonies,predicted_colonies,TP,FP,FN,precision,recall,F1,count_MAE,count_RMSE,mean_signed_count_error,confidence_threshold,NMS_IoU,matching_IoU,image_size,max_detections,checkpoint
+BIOCOUNT Model 1,YOLO11n,test,56,8618,8546,7995,551,623,0.935525,0.927709,0.931601,4.5,8.620988,-1.285714,0.29,0.45,0.5,1280,1000,/content/drive/MyDrive/BITCOUNT/training_runs/full_image_baseline/weights/best.pt

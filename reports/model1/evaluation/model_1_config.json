@@ -1,0 +1,57 @@
+{
+    "project": "BIOCOUNT",
+    "model_version": "Model 1 - Full Image Baseline",
+    "architecture": "YOLO11n",
+    "initial_weights": "yolo11n.pt",
+    "best_checkpoint": "/content/drive/MyDrive/BITCOUNT/training_runs/full_image_baseline/weights/best.pt",
+    "last_checkpoint": "/content/drive/MyDrive/BITCOUNT/training_runs/full_image_baseline/weights/last.pt",
+    "dataset": {
+        "root": "/content/biocount_full/biocount_full",
+        "yaml": "/content/biocount_full/biocount_full/data.yaml",
+        "classes": {
+            "0": "colony"
+        },
+        "train_images": 258,
+        "validation_images": 55,
+        "test_images": 56,
+        "total_images": 369,
+        "total_annotations": 56862,
+        "split_method": "Image-level stratified by density",
+        "random_state": 42
+    },
+    "training": {
+        "epochs": 100,
+        "image_size": 1280,
+        "batch_size": 2,
+        "optimizer": "AdamW (Ultralytics auto selection)",
+        "device": "Tesla T4",
+        "workers": 2,
+        "patience": 20,
+        "pretrained": true,
+        "amp": true,
+        "cache": false,
+        "seed": 42,
+        "deterministic": true,
+        "save": true,
+        "save_period": 1,
+        "training_time_hours": 1.012
+    },
+    "inference": {
+        "confidence_threshold": 0.29,
+        "nms_iou": 0.45,
+        "image_size": 1280,
+        "max_detections": 1000
+    },
+    "evaluation": {
+        "matching_method": "One-to-one threshold-aware Hungarian matching",
+        "matching_iou_threshold": 0.5,
+        "validation_threshold_selection": true,
+        "test_used_for_threshold_selection": false
+    },
+    "environment": {
+        "ultralytics": "8.4.263",
+        "python": "3.13.18",
+        "pytorch": "2.14.1+cu130",
+        "gpu": "Tesla T4"
+    }
+}
