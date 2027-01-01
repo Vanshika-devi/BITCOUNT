@@ -1,0 +1,14 @@
+# BIOCOUNT — Model 2 training environment
+# Python 3.11 recommended
+
+ultralytics==8.4.264
+numpy
+pandas
+opencv-python
+Pillow
+PyYAML
+matplotlib
+seaborn
+scipy
+tqdm
+psutil
