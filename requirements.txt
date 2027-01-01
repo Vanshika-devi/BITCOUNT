@@ -1,5 +1,6 @@
-# BIOCOUNT — Model 2 training environment
-# Python 3.11 recommended
+﻿# BIOCOUNT — Python 3.11 environment
+# Install PyTorch separately using the appropriate CUDA wheel index.
+# Current local GPU setup: torch 2.10.0+cu128, torchvision 0.25.0+cu128
 
 ultralytics==8.4.264
 numpy

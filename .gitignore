@@ -72,3 +72,6 @@ dist/
 build/
 node_modules/
 coverage/
+
+# Additional BIOCOUNT exclusions
+datasets/

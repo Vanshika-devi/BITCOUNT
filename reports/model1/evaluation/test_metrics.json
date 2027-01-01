@@ -1,0 +1,23 @@
+{
+    "model": "BIOCOUNT Model 1",
+    "model_architecture": "YOLO11n",
+    "evaluation_split": "test",
+    "number_of_images": 56,
+    "actual_colonies": 8618,
+    "predicted_colonies": 8546,
+    "TP": 7995,
+    "FP": 551,
+    "FN": 623,
+    "precision": 0.935525,
+    "recall": 0.927709,
+    "F1": 0.931601,
+    "count_MAE": 4.5,
+    "count_RMSE": 8.620988,
+    "mean_signed_count_error": -1.285714,
+    "confidence_threshold": 0.29,
+    "NMS_IoU": 0.45,
+    "matching_IoU": 0.5,
+    "image_size": 1280,
+    "max_detections": 1000,
+    "checkpoint": "/content/drive/MyDrive/BITCOUNT/training_runs/full_image_baseline/weights/best.pt"
+}
